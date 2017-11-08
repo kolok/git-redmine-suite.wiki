@@ -1,3 +1,5 @@
+Note: This wiki was copied from [original Celogeek version](https://github.com/celogeek/git-redmine-suite.wiki.git)
+
 # Git Redmine Suite
 
 ## Description
