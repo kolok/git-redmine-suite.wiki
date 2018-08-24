@@ -4,7 +4,7 @@ In your terminal, type this :
 
 ```
 cd /tmp
-git clone https://github.com/celogeek/git-redmine-suite.git
+git clone https://github.com/kolok/git-redmine-suite.git
 cd git-redmine-suite
 ./install.sh
 ```
